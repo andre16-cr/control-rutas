@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T19:11:48.153274+00:00",
+  "generated_at": "2026-12-02T21:21:44.227487+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-02T18:43:35.468Z"
+    "modified_time": "2026-12-02T21:21:18.005Z"
   },
   "records": [
     {
@@ -82224,7 +82224,7 @@
       "destino": "CONSIGNACION",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "SAN JOSE AV.10"
@@ -82296,7 +82296,7 @@
       "destino": "ENVIAR SELLOS",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -82368,7 +82368,7 @@
       "destino": "ENVIAR SIGMA MTV",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -82380,7 +82380,7 @@
       "destino": "ENVIAR MOISA / ELADIO",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -82440,9 +82440,9 @@
       "destino": "TRAMITAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "TRASLADO",
       "urgencia": false,
-      "observaciones": "",
+      "observaciones": "SE CAMBIA POR URGENCIAS",
       "ubicacion": ""
     },
     {
@@ -82452,9 +82452,9 @@
       "destino": "ENTREGAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "TRASLADO",
       "urgencia": false,
-      "observaciones": "",
+      "observaciones": "SE CAMBIA POR URGENCIAS",
       "ubicacion": "EL TEJAR"
     },
     {
@@ -82548,9 +82548,9 @@
       "destino": "TRAMITAR",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "TRASLADO",
+      "estado": "COMPLETADO",
       "urgencia": false,
-      "observaciones": "SE CAMBIA POR URGENCIAS",
+      "observaciones": "",
       "ubicacion": ""
     },
     {
@@ -82608,7 +82608,7 @@
       "destino": "KERRY",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "CURRIDABAT"
@@ -82620,7 +82620,7 @@
       "destino": "KERRY",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -82632,7 +82632,7 @@
       "destino": "KERRY",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -82684,6 +82684,54 @@
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "BELEN"
+    },
+    {
+      "id": "20261202-041",
+      "fecha": "2026-12-02",
+      "lugar": "CAJETA",
+      "destino": "CLIENTE SELLOS",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261202-042",
+      "fecha": "2026-12-02",
+      "lugar": "REAL INTERCONTINENTAL",
+      "destino": "ENTREGA / DEVOLUCION",
+      "responsable": "CHITO",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261202-043",
+      "fecha": "2026-12-02",
+      "lugar": "INDUDI",
+      "destino": "UNILEVER",
+      "responsable": "CHITO",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "CASTELLA"
+    },
+    {
+      "id": "20261202-044",
+      "fecha": "2026-12-02",
+      "lugar": "CAPRIS",
+      "destino": "OFICINA ECOLAB",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "URUCA"
     }
   ]
 }
