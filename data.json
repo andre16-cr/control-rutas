@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T17:07:11.084951+00:00",
+  "generated_at": "2026-12-03T21:10:41.226110+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-03T16:54:30.877Z"
+    "modified_time": "2026-12-03T20:43:25.047Z"
   },
   "records": [
     {
@@ -82752,7 +82752,7 @@
       "destino": "ENTREGAR X2 TRAMITAR X6",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -82800,7 +82800,7 @@
       "destino": "ENTREGAR X3",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "BELEN"
@@ -82812,7 +82812,7 @@
       "destino": "ENTREGAR NE",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "COYOL"
@@ -82872,7 +82872,7 @@
       "destino": "JW",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "SAN FRANCISCO"
@@ -82884,7 +82884,7 @@
       "destino": "ENVIAR JW",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -82896,7 +82896,7 @@
       "destino": "KERRY / DEVOLUCION",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "CASTELLA"
@@ -82908,7 +82908,7 @@
       "destino": "KERRY",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -82920,7 +82920,7 @@
       "destino": "ENTREGAR",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "PAVAS"
@@ -82944,13 +82944,25 @@
       "destino": "ENTREGAR CARLOS CORRALES",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
     },
     {
       "id": "20261203-019",
+      "fecha": "2026-12-03",
+      "lugar": "TECNOFIJACIONES",
+      "destino": "KERRY",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "URUCA"
+    },
+    {
+      "id": "20261203-020",
       "fecha": "2026-12-03",
       "lugar": "ZARCEREÑO",
       "destino": "ENVIAR LECTROBEYCO",
@@ -82962,7 +82974,7 @@
       "ubicacion": ""
     },
     {
-      "id": "20261203-020",
+      "id": "20261203-021",
       "fecha": "2026-12-03",
       "lugar": "EPA",
       "destino": "SAMTEC",
@@ -82974,43 +82986,43 @@
       "ubicacion": ""
     },
     {
-      "id": "20261203-021",
+      "id": "20261203-022",
       "fecha": "2026-12-03",
       "lugar": "SAMTEC",
       "destino": "ENTREGAR",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "PARQUE INDUSTRIAL Z"
     },
     {
-      "id": "20261203-022",
+      "id": "20261203-023",
       "fecha": "2026-12-03",
       "lugar": "CERRAJERIA EXPRESS",
       "destino": "GUTIS",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
     },
     {
-      "id": "20261203-023",
+      "id": "20261203-024",
       "fecha": "2026-12-03",
       "lugar": "GUTIS",
       "destino": "ENTREGAR GUTIS",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "CITA 1 PM",
       "ubicacion": "PAVAS"
     },
     {
-      "id": "20261203-024",
+      "id": "20261203-025",
       "fecha": "2026-12-03",
       "lugar": "SIGMA CARTAGO",
       "destino": "TRAMITAR",
@@ -83022,19 +83034,19 @@
       "ubicacion": ""
     },
     {
-      "id": "20261203-025",
+      "id": "20261203-026",
       "fecha": "2026-12-03",
       "lugar": "IRSA",
       "destino": "ENTREGAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "EL TEJAR"
     },
     {
-      "id": "20261203-026",
+      "id": "20261203-027",
       "fecha": "2026-12-03",
       "lugar": "CENTRAL VETERINARIA",
       "destino": "ENTREGAR",
@@ -83046,7 +83058,7 @@
       "ubicacion": "CARTAGO"
     },
     {
-      "id": "20261203-027",
+      "id": "20261203-028",
       "fecha": "2026-12-03",
       "lugar": "UTH URUCA",
       "destino": "PARADISE",
@@ -83058,7 +83070,7 @@
       "ubicacion": ""
     },
     {
-      "id": "20261203-028",
+      "id": "20261203-029",
       "fecha": "2026-12-03",
       "lugar": "COPRE",
       "destino": "PARADISE",
@@ -83070,7 +83082,7 @@
       "ubicacion": "URUCA"
     },
     {
-      "id": "20261203-029",
+      "id": "20261203-030",
       "fecha": "2026-12-03",
       "lugar": "FABRICA",
       "destino": "PARADISE",
@@ -83082,7 +83094,7 @@
       "ubicacion": "HEREDIA"
     },
     {
-      "id": "20261203-030",
+      "id": "20261203-031",
       "fecha": "2026-12-03",
       "lugar": "PARADISE",
       "destino": "ENTREGAR",
@@ -83094,19 +83106,43 @@
       "ubicacion": ""
     },
     {
-      "id": "20261203-031",
+      "id": "20261203-032",
       "fecha": "2026-12-03",
       "lugar": "BUEN PRECIO",
       "destino": "OFICINA",
-      "responsable": "GABRIEL",
+      "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "CURRIDABAT"
     },
     {
-      "id": "20261203-032",
+      "id": "20261203-033",
+      "fecha": "2026-12-03",
+      "lugar": "TUBOCOBRE",
+      "destino": "PRO SALUD",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "PAVAS"
+    },
+    {
+      "id": "20261203-034",
+      "fecha": "2026-12-03",
+      "lugar": "OCAMPO",
+      "destino": "ENVIAR PRO SALUD",
+      "responsable": "CHITO",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261203-035",
       "fecha": "2026-12-03",
       "lugar": "SATEC",
       "destino": "OFICINA",
