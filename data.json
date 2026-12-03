@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T22:10:46.041744+00:00",
+  "generated_at": "2026-12-03T23:38:57.672143+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-03T22:03:32.906Z"
+    "modified_time": "2026-12-03T22:59:46.766Z"
   },
   "records": [
     {
@@ -82860,7 +82860,7 @@
       "destino": "JW",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "TRASLADO",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "NO TIENEN SISTEMA",
       "ubicacion": ""
@@ -83028,9 +83028,9 @@
       "destino": "TRAMITAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "TRASLADO",
       "urgencia": false,
-      "observaciones": "",
+      "observaciones": "SE TRASLADA POR URGENCIA",
       "ubicacion": ""
     },
     {
@@ -83052,7 +83052,7 @@
       "destino": "ENTREGAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "CARTAGO"
@@ -83100,7 +83100,7 @@
       "destino": "ENTREGAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
