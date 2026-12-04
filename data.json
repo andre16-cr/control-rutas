@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T15:41:23.547533+00:00",
+  "generated_at": "2026-12-04T16:57:16.761527+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-04T15:34:58.401Z"
+    "modified_time": "2026-12-04T16:31:41.087Z"
   },
   "records": [
     {
@@ -83184,7 +83184,7 @@
       "destino": "ENTREGAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "HEREDIA"
@@ -83244,7 +83244,7 @@
       "destino": "POCHOTE",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -83328,7 +83328,7 @@
       "destino": "MEXI",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "CARTAGO"
@@ -83376,7 +83376,7 @@
       "destino": "JW / OFICINA / DEVOLUCION",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "GOICOECHEA"
@@ -83388,7 +83388,7 @@
       "destino": "DEVOLUCION",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "HATILLO SAN JOSE"
@@ -83440,6 +83440,42 @@
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "HEREDIA"
+    },
+    {
+      "id": "20261204-025",
+      "fecha": "2026-12-04",
+      "lugar": "SIESA",
+      "destino": "ECOLAB",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "SANTA ANA"
+    },
+    {
+      "id": "20261204-026",
+      "fecha": "2026-12-04",
+      "lugar": "FERRETECNICA",
+      "destino": "ECOLAB",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "SAN FRANCISCO"
+    },
+    {
+      "id": "20261204-027",
+      "fecha": "2026-12-04",
+      "lugar": "ECOLAB",
+      "destino": "ENTREGAR",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "COYOL"
     }
   ]
 }
