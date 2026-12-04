@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T16:57:16.761527+00:00",
+  "generated_at": "2026-12-04T18:02:25.517652+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-04T16:31:41.087Z"
+    "modified_time": "2026-12-04T17:01:36.279Z"
   },
   "records": [
     {
@@ -83196,7 +83196,7 @@
       "destino": "ENTREGAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "BELEN"
@@ -83232,7 +83232,7 @@
       "destino": "POCHOTE",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -83304,7 +83304,7 @@
       "destino": "MEXI",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "ZAPOTE"
@@ -83352,7 +83352,7 @@
       "destino": "ACESCO",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "CALLE BLANCOS"
