@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T18:02:25.517652+00:00",
+  "generated_at": "2026-12-04T20:04:25.491104+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-04T17:01:36.279Z"
+    "modified_time": "2026-12-04T19:53:19.217Z"
   },
   "records": [
     {
@@ -83160,9 +83160,9 @@
       "destino": "DEL ORO",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "TRASLADO",
       "urgencia": false,
-      "observaciones": "",
+      "observaciones": "SE CAMBIA PARA CUBRIR URGENCIAS",
       "ubicacion": ""
     },
     {
@@ -83172,7 +83172,7 @@
       "destino": "ENTREGAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -83220,9 +83220,9 @@
       "destino": "ENTREGAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "TRASLADO",
       "urgencia": false,
-      "observaciones": "",
+      "observaciones": "SE CAMBIA PARA CUBRIR URGENCIAS",
       "ubicacion": "BELEN"
     },
     {
@@ -83256,7 +83256,7 @@
       "destino": "POCHOTE",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -83280,9 +83280,9 @@
       "destino": "TRAMITAR",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "TRASLADO",
       "urgencia": false,
-      "observaciones": "",
+      "observaciones": "SE CAMBIA POR URGENCIA DE INTERCONTINENTAL",
       "ubicacion": ""
     },
     {
@@ -83292,7 +83292,7 @@
       "destino": "MEXI",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "HEREDIA"
@@ -83364,7 +83364,7 @@
       "destino": "ENVIAR ACESCO",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -83400,7 +83400,7 @@
       "destino": "REAL INTERCONTINENTAL",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -83412,7 +83412,7 @@
       "destino": "ENTREGAR",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -83424,7 +83424,7 @@
       "destino": "CRISTAL",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -83436,7 +83436,7 @@
       "destino": "ENTREGAR TURBINA",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "HEREDIA"
@@ -83448,7 +83448,7 @@
       "destino": "ECOLAB",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "SANTA ANA"
@@ -83460,7 +83460,7 @@
       "destino": "ECOLAB",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "SAN FRANCISCO"
@@ -83470,12 +83470,60 @@
       "fecha": "2026-12-04",
       "lugar": "ECOLAB",
       "destino": "ENTREGAR",
-      "responsable": "WAY",
+      "responsable": "GABRIEL",
       "compromiso": "",
       "estado": "PENDIENTE",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "COYOL"
+    },
+    {
+      "id": "20261204-028",
+      "fecha": "2026-12-04",
+      "lugar": "SUR LOURDES",
+      "destino": "WALMART",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261204-029",
+      "fecha": "2026-12-04",
+      "lugar": "WALMART",
+      "destino": "ENTREGAR",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "COYOL"
+    },
+    {
+      "id": "20261204-030",
+      "fecha": "2026-12-04",
+      "lugar": "MAFISA",
+      "destino": "KERRY",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "CALLE BLANCOS"
+    },
+    {
+      "id": "20261204-031",
+      "fecha": "2026-12-04",
+      "lugar": "KERRY",
+      "destino": "ENTREGAR",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "PAVAS"
     }
   ]
 }
