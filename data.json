@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T20:04:25.491104+00:00",
+  "generated_at": "2026-12-04T21:24:58.696314+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-04T19:53:19.217Z"
+    "modified_time": "2026-12-04T21:03:18.062Z"
   },
   "records": [
     {
@@ -83316,7 +83316,7 @@
       "destino": "MEXI",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "URUCA"
@@ -83340,7 +83340,7 @@
       "destino": "ENVIAR MEXI",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -83496,7 +83496,7 @@
       "destino": "ENTREGAR",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "COYOL"
@@ -83524,6 +83524,30 @@
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "PAVAS"
+    },
+    {
+      "id": "20261204-032",
+      "fecha": "2026-12-04",
+      "lugar": "INTERCONTINENTAL",
+      "destino": "DEVOLUCION",
+      "responsable": "CHITO",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261204-033",
+      "fecha": "2026-12-04",
+      "lugar": "GRUPO 10 PAVAS",
+      "destino": "DEVOLUCION",
+      "responsable": "CHITO",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
     }
   ]
 }
