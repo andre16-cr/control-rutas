@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T20:07:34.840475+00:00",
+  "generated_at": "2026-12-08T20:40:46.031048+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-08T19:54:49.277Z"
+    "modified_time": "2026-12-08T20:34:50.869Z"
   },
   "records": [
     {
@@ -84096,7 +84096,7 @@
       "destino": "ENTREGAR / TRAMITAR",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -84180,9 +84180,9 @@
       "destino": "ENVIAR PLANTA NISPERO",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "TRASLADO",
       "urgencia": false,
-      "observaciones": "",
+      "observaciones": "SE TRASLADA POR URGENCIA Y CHOQUE",
       "ubicacion": ""
     },
     {
@@ -84296,14 +84296,14 @@
     {
       "id": "20261208-019",
       "fecha": "2026-12-08",
-      "lugar": "CITRICOS",
+      "lugar": "CITRICOS / DEL ORO",
       "destino": "ENTREGAR",
       "responsable": "GABRIEL",
       "compromiso": "",
       "estado": "PENDIENTE",
       "urgencia": false,
       "observaciones": "",
-      "ubicacion": "COYOL"
+      "ubicacion": ""
     },
     {
       "id": "20261208-020",
