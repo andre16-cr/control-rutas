@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T17:26:22.980993+00:00",
+  "generated_at": "2026-12-14T20:58:47.959170+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-14T17:21:13.721Z"
+    "modified_time": "2026-12-14T20:56:07.329Z"
   },
   "records": [
     {
@@ -85776,7 +85776,7 @@
       "destino": "PROSALUD",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -85836,7 +85836,7 @@
       "destino": "STOCK",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "CURRIDABAT"
@@ -85884,7 +85884,7 @@
       "destino": "ENTREGAR",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "SAN SEBAS"
@@ -85908,7 +85908,7 @@
       "destino": "ALCAMES",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -85920,7 +85920,7 @@
       "destino": "CEMENTOS PROGRESO",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "CURRIDABAT"
@@ -85932,7 +85932,7 @@
       "destino": "ENTREGAR",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -85944,7 +85944,7 @@
       "destino": "UNILEVER",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -85952,14 +85952,14 @@
     {
       "id": "20261214-031",
       "fecha": "2026-12-14",
-      "lugar": "ROAG",
+      "lugar": "SUMINOX",
       "destino": "UNILEVER",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
-      "ubicacion": "URUCA - HOSP. MEXICO"
+      "ubicacion": "CURRIDABAT / HEREDIA"
     },
     {
       "id": "20261214-032",
@@ -85968,7 +85968,7 @@
       "destino": "UNILEVER",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -85980,10 +85980,106 @@
       "destino": "ENTREGAR",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "BELEN"
+    },
+    {
+      "id": "20261214-034",
+      "fecha": "2026-12-14",
+      "lugar": "TECNOVAL",
+      "destino": "CONSIGNACION",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "ZAPOTE"
+    },
+    {
+      "id": "20261214-035",
+      "fecha": "2026-12-14",
+      "lugar": "UTH CALLE BLANCOS",
+      "destino": "CONSIGNACION",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261214-036",
+      "fecha": "2026-12-14",
+      "lugar": "CRISTAL",
+      "destino": "JYB",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "HEREDIA"
+    },
+    {
+      "id": "20261214-037",
+      "fecha": "2026-12-14",
+      "lugar": "JYB",
+      "destino": "ENTREGAR MOTOR",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261214-038",
+      "fecha": "2026-12-14",
+      "lugar": "OFICINA",
+      "destino": "CANET",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261214-039",
+      "fecha": "2026-12-14",
+      "lugar": "CANET",
+      "destino": "ENTREGAR",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "SAN JOSE CENTRO"
+    },
+    {
+      "id": "20261214-040",
+      "fecha": "2026-12-14",
+      "lugar": "OFICINA",
+      "destino": "ELECTROBEYCO",
+      "responsable": "WILLIAM",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261214-041",
+      "fecha": "2026-12-14",
+      "lugar": "SAN CARLEÑO",
+      "destino": "ENVIAR ELECTOBEYCO",
+      "responsable": "WILLIAM",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
     }
   ]
 }
