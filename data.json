@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T20:58:47.959170+00:00",
+  "generated_at": "2026-12-14T22:36:35.721095+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-14T20:56:07.329Z"
+    "modified_time": "2026-12-14T21:58:07.543Z"
   },
   "records": [
     {
@@ -85644,7 +85644,7 @@
       "destino": "KERRY",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "SAN FRANCISCO"
@@ -85740,7 +85740,7 @@
       "destino": "ENTREGAR",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -86040,7 +86040,7 @@
       "destino": "CANET",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -86052,7 +86052,7 @@
       "destino": "ENTREGAR",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "SAN JOSE CENTRO"
@@ -86076,7 +86076,7 @@
       "destino": "ENVIAR ELECTOBEYCO",
       "responsable": "WILLIAM",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
