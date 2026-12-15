@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T20:18:48.003903+00:00",
+  "generated_at": "2026-12-15T22:34:14.830859+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-15T19:32:42.241Z"
+    "modified_time": "2026-12-15T22:27:37.854Z"
   },
   "records": [
     {
@@ -86146,9 +86146,9 @@
       "fecha": "2026-12-15",
       "lugar": "UTH CALLE BLANCOS",
       "destino": "CONSIGNACION",
-      "responsable": "WAY",
+      "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -86220,7 +86220,7 @@
       "destino": "ENTREGAR",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "SAN SEBAS"
@@ -86280,7 +86280,7 @@
       "destino": "FIRESTONE",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -86316,13 +86316,25 @@
       "destino": "ENTREGAR",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
     },
     {
       "id": "20261215-021",
+      "fecha": "2026-12-15",
+      "lugar": "MEGALINEAS",
+      "destino": "OFICINA",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "TIBAS"
+    },
+    {
+      "id": "20261215-022",
       "fecha": "2026-12-15",
       "lugar": "MENDEZ",
       "destino": "FABRICA",
@@ -86334,7 +86346,7 @@
       "ubicacion": ""
     },
     {
-      "id": "20261215-022",
+      "id": "20261215-023",
       "fecha": "2026-12-15",
       "lugar": "FABRICA",
       "destino": "LLEVAR TUBOS",
@@ -86346,7 +86358,7 @@
       "ubicacion": "HEREDIA"
     },
     {
-      "id": "20261215-023",
+      "id": "20261215-024",
       "fecha": "2026-12-15",
       "lugar": "CARAZO",
       "destino": "PARADISE",
@@ -86358,7 +86370,7 @@
       "ubicacion": "COYOL"
     },
     {
-      "id": "20261215-024",
+      "id": "20261215-025",
       "fecha": "2026-12-15",
       "lugar": "CAPRIS",
       "destino": "SIGMA",
@@ -86370,7 +86382,7 @@
       "ubicacion": "URUCA"
     },
     {
-      "id": "20261215-025",
+      "id": "20261215-026",
       "fecha": "2026-12-15",
       "lugar": "STEREN CURRI",
       "destino": "SIGMA",
@@ -86382,7 +86394,7 @@
       "ubicacion": ""
     },
     {
-      "id": "20261215-026",
+      "id": "20261215-027",
       "fecha": "2026-12-15",
       "lugar": "NOVATEC",
       "destino": "SIGMA",
@@ -86394,19 +86406,19 @@
       "ubicacion": "SANTA ANA"
     },
     {
-      "id": "20261215-027",
+      "id": "20261215-028",
       "fecha": "2026-12-15",
       "lugar": "SIGMA CARTAGO",
       "destino": "ENTREGAR TRAMITAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
     },
     {
-      "id": "20261215-028",
+      "id": "20261215-029",
       "fecha": "2026-12-15",
       "lugar": "DEMASA PAVAS",
       "destino": "ENTREGAR",
@@ -86418,7 +86430,7 @@
       "ubicacion": ""
     },
     {
-      "id": "20261215-029",
+      "id": "20261215-030",
       "fecha": "2026-12-15",
       "lugar": "SOLUCIONES VERDES",
       "destino": "KERRY",
@@ -86430,7 +86442,7 @@
       "ubicacion": ""
     },
     {
-      "id": "20261215-030",
+      "id": "20261215-031",
       "fecha": "2026-12-15",
       "lugar": "KERRY",
       "destino": "ENTREGAR",
@@ -86442,7 +86454,7 @@
       "ubicacion": "PAVAS"
     },
     {
-      "id": "20261215-031",
+      "id": "20261215-032",
       "fecha": "2026-12-15",
       "lugar": "ROSEJO",
       "destino": "CONSIGNACION",
@@ -86454,7 +86466,7 @@
       "ubicacion": "PAVAS"
     },
     {
-      "id": "20261215-032",
+      "id": "20261215-033",
       "fecha": "2026-12-15",
       "lugar": "CERVECERIA",
       "destino": "ENTREGAR",
@@ -86466,7 +86478,7 @@
       "ubicacion": ""
     },
     {
-      "id": "20261215-033",
+      "id": "20261215-034",
       "fecha": "2026-12-15",
       "lugar": "ALMACENES UNIDOS",
       "destino": "ALCAMES",
@@ -86478,7 +86490,7 @@
       "ubicacion": "HATILLO"
     },
     {
-      "id": "20261215-034",
+      "id": "20261215-035",
       "fecha": "2026-12-15",
       "lugar": "OFICINA",
       "destino": "INDUNI",
@@ -86490,7 +86502,7 @@
       "ubicacion": ""
     },
     {
-      "id": "20261215-035",
+      "id": "20261215-036",
       "fecha": "2026-12-15",
       "lugar": "INDUNI",
       "destino": "ENTREGAR",
@@ -86502,7 +86514,7 @@
       "ubicacion": ""
     },
     {
-      "id": "20261215-036",
+      "id": "20261215-037",
       "fecha": "2026-12-15",
       "lugar": "ARSA",
       "destino": "ALCAMES",
