@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T16:41:41.586896+00:00",
+  "generated_at": "2026-12-16T17:42:05.441253+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-16T16:10:48.332Z"
+    "modified_time": "2026-12-16T17:39:02.705Z"
   },
   "records": [
     {
@@ -86568,7 +86568,7 @@
       "destino": "COVIDEN",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "ALAJUELA"
@@ -86616,7 +86616,7 @@
       "destino": "FIRESTONES",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -86736,7 +86736,7 @@
       "destino": "ENTREGAR",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "SAN FRANCISCO"
@@ -86748,7 +86748,7 @@
       "destino": "KERRY",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -86772,7 +86772,7 @@
       "destino": "KERRY",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -86844,7 +86844,7 @@
       "destino": "ENTREGAR",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "BELEN"
@@ -86872,6 +86872,42 @@
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "COYOL"
+    },
+    {
+      "id": "20261216-030",
+      "fecha": "2026-12-16",
+      "lugar": "CONSTRUPLAZA ESCAZU",
+      "destino": "CRISTAL",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261216-031",
+      "fecha": "2026-12-16",
+      "lugar": "TECNOVAL",
+      "destino": "CRISTAL",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "CONTADO",
+      "ubicacion": "ZAPOTE"
+    },
+    {
+      "id": "20261216-032",
+      "fecha": "2026-12-16",
+      "lugar": "CRISTAL",
+      "destino": "ENTREGAR",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "HEREDIA"
     }
   ]
 }
