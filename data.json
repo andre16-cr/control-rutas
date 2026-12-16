@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T15:33:00.963128+00:00",
+  "generated_at": "2026-12-16T16:41:41.586896+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-16T15:16:43.901Z"
+    "modified_time": "2026-12-16T16:10:48.332Z"
   },
   "records": [
     {
@@ -86604,7 +86604,7 @@
       "destino": "FIRESTONE / CENTRAL VET",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "ZAPOTE"
@@ -86724,7 +86724,7 @@
       "destino": "CLOROX",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -86808,7 +86808,7 @@
       "destino": "UNILEVER",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "SAN JOSE"
@@ -86820,7 +86820,7 @@
       "destino": "UNILEVER / HIDROLAVADORA",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "URUCA"
