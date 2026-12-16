@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T21:02:02.615791+00:00",
+  "generated_at": "2026-12-16T22:26:47.528316+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-16T20:57:06.386Z"
+    "modified_time": "2026-12-16T22:17:32.922Z"
   },
   "records": [
     {
@@ -86604,7 +86604,7 @@
       "destino": "ENTREGAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -86616,7 +86616,7 @@
       "destino": "SIGMA CARTAGO",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -86628,7 +86628,7 @@
       "destino": "ENTREGAR",
       "responsable": "GABRIEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
@@ -87000,7 +87000,7 @@
       "destino": "UNILEVER",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "HEREDIA"
@@ -87016,6 +87016,30 @@
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "BELEN"
+    },
+    {
+      "id": "20261216-042",
+      "fecha": "2026-12-16",
+      "lugar": "ELADIO ARIAS",
+      "destino": "ENVIAR",
+      "responsable": "ARON",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261216-043",
+      "fecha": "2026-12-16",
+      "lugar": "MOISA",
+      "destino": "ENVIAR",
+      "responsable": "ARON",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "ENCOMIENDA"
     }
   ]
 }
