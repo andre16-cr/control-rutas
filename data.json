@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T15:15:56.032947+00:00",
+  "generated_at": "2026-12-17T16:03:46.985921+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-17T14:58:15.953Z"
+    "modified_time": "2026-12-17T15:59:00.921Z"
   },
   "records": [
     {
@@ -87048,7 +87048,7 @@
       "destino": "SIGMA CARTAGO",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "BELEN"
@@ -87144,7 +87144,7 @@
       "destino": "ENTREGAR",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "COYOL"
@@ -87252,7 +87252,7 @@
       "destino": "STOCK X2",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "ZAPOTE"
@@ -87326,6 +87326,18 @@
       "compromiso": "",
       "estado": "PENDIENTE",
       "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-025",
+      "fecha": "2026-12-17",
+      "lugar": "DOCUMENTOS ADRI",
+      "destino": "OFICINA",
+      "responsable": "CHITO",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
     }
