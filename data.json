@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T22:26:47.528316+00:00",
+  "generated_at": "2026-12-17T15:15:56.032947+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-16T22:17:32.922Z"
+    "modified_time": "2026-12-17T14:58:15.953Z"
   },
   "records": [
     {
@@ -86988,7 +86988,7 @@
       "destino": "ENTREGAR",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "HEREDIA"
@@ -87012,7 +87012,7 @@
       "destino": "ENTREGAR",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "BELEN"
@@ -87040,6 +87040,294 @@
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "ENCOMIENDA"
+    },
+    {
+      "id": "20261217-001",
+      "fecha": "2026-12-17",
+      "lugar": "LEAHO",
+      "destino": "SIGMA CARTAGO",
+      "responsable": "CHITO",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "BELEN"
+    },
+    {
+      "id": "20261217-002",
+      "fecha": "2026-12-17",
+      "lugar": "SIGMA CARTAGO",
+      "destino": "ENTREGAR",
+      "responsable": "CHITO",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-003",
+      "fecha": "2026-12-17",
+      "lugar": "TECNOVAL",
+      "destino": "SAVAL",
+      "responsable": "CHITO",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "ZAPOTE"
+    },
+    {
+      "id": "20261217-004",
+      "fecha": "2026-12-17",
+      "lugar": "SAVAL",
+      "destino": "ENTREGAR",
+      "responsable": "CHITO",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "LA LIMA"
+    },
+    {
+      "id": "20261217-005",
+      "fecha": "2026-12-17",
+      "lugar": "FERRETECNICA",
+      "destino": "CAFE REY",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "SAN FRANCISCO"
+    },
+    {
+      "id": "20261217-006",
+      "fecha": "2026-12-17",
+      "lugar": "CAFE VOLIO",
+      "destino": "ENTREGAR",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-007",
+      "fecha": "2026-12-17",
+      "lugar": "INTELEC SAN JOSÉ",
+      "destino": "SIGMA CARTAGO",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-008",
+      "fecha": "2026-12-17",
+      "lugar": "SIGMA CARTAGO",
+      "destino": "ENTREGAR",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-009",
+      "fecha": "2026-12-17",
+      "lugar": "WALMART",
+      "destino": "ENTREGAR",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "COYOL"
+    },
+    {
+      "id": "20261217-010",
+      "fecha": "2026-12-17",
+      "lugar": "UNIDOS MAYOREO",
+      "destino": "CONSIGNACION",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "HATILLO SAN JOSE"
+    },
+    {
+      "id": "20261217-011",
+      "fecha": "2026-12-17",
+      "lugar": "TORCASA",
+      "destino": "CONSIGNACION",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "SAN JOSE AV.10"
+    },
+    {
+      "id": "20261217-012",
+      "fecha": "2026-12-17",
+      "lugar": "TALLER CHUSS",
+      "destino": "MOTO",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-013",
+      "fecha": "2026-12-17",
+      "lugar": "BARQUERO",
+      "destino": "ENVIAR MEXI",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-014",
+      "fecha": "2026-12-17",
+      "lugar": "MAZ",
+      "destino": "DEVOLUCION",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-015",
+      "fecha": "2026-12-17",
+      "lugar": "ELYON",
+      "destino": "DEVOLUCION",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "TIBAS"
+    },
+    {
+      "id": "20261217-016",
+      "fecha": "2026-12-17",
+      "lugar": "CAPRIS",
+      "destino": "STOCK",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "URUCA"
+    },
+    {
+      "id": "20261217-017",
+      "fecha": "2026-12-17",
+      "lugar": "TUBO COBRE",
+      "destino": "STOCK",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-018",
+      "fecha": "2026-12-17",
+      "lugar": "TECNOVAL",
+      "destino": "STOCK X2",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "ZAPOTE"
+    },
+    {
+      "id": "20261217-019",
+      "fecha": "2026-12-17",
+      "lugar": "ARSA",
+      "destino": "STOCK",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "GOICOECHEA"
+    },
+    {
+      "id": "20261217-020",
+      "fecha": "2026-12-17",
+      "lugar": "BRIDGESTONE",
+      "destino": "ENTREGAR",
+      "responsable": "MANUEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-021",
+      "fecha": "2026-12-17",
+      "lugar": "NOVEX HEREDIA",
+      "destino": "UNILEVER",
+      "responsable": "MANUEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-022",
+      "fecha": "2026-12-17",
+      "lugar": "UNILEVER",
+      "destino": "ENTREGAR",
+      "responsable": "MANUEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "BELEN"
+    },
+    {
+      "id": "20261217-023",
+      "fecha": "2026-12-17",
+      "lugar": "FABRICA",
+      "destino": "CHIQUITA",
+      "responsable": "MANUEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "HEREDIA"
+    },
+    {
+      "id": "20261217-024",
+      "fecha": "2026-12-17",
+      "lugar": "MENDEZ",
+      "destino": "ENVIAR CHIQUITA",
+      "responsable": "MANUEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
     }
   ]
 }
