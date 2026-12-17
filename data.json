@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T16:05:53.935088+00:00",
+  "generated_at": "2026-12-17T21:52:47.762025+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-17T15:59:00.921Z"
+    "modified_time": "2026-12-17T21:39:58.103Z"
   },
   "records": [
     {
@@ -87060,7 +87060,7 @@
       "destino": "ENTREGAR",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -87072,7 +87072,7 @@
       "destino": "SAVAL",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "ZAPOTE"
@@ -87096,7 +87096,7 @@
       "destino": "CAFE REY",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "SAN FRANCISCO"
@@ -87108,7 +87108,7 @@
       "destino": "ENTREGAR",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -87120,7 +87120,7 @@
       "destino": "SIGMA CARTAGO",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -87132,7 +87132,7 @@
       "destino": "ENTREGAR",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -87154,7 +87154,7 @@
       "fecha": "2026-12-17",
       "lugar": "UNIDOS MAYOREO",
       "destino": "CONSIGNACION",
-      "responsable": "WAY",
+      "responsable": "CHITO",
       "compromiso": "",
       "estado": "PENDIENTE",
       "urgencia": false,
@@ -87168,7 +87168,7 @@
       "destino": "CONSIGNACION",
       "responsable": "WAY",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "SAN JOSE AV.10"
@@ -87192,7 +87192,7 @@
       "destino": "ENVIAR MEXI",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -87204,7 +87204,7 @@
       "destino": "DEVOLUCION",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -87212,41 +87212,77 @@
     {
       "id": "20261217-015",
       "fecha": "2026-12-17",
+      "lugar": "SUR",
+      "destino": "ALCAMES",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-016",
+      "fecha": "2026-12-17",
+      "lugar": "ALCAMES",
+      "destino": "ENTREGAR",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "SAN SEBAS"
+    },
+    {
+      "id": "20261217-017",
+      "fecha": "2026-12-17",
       "lugar": "ELYON",
       "destino": "DEVOLUCION",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "TIBAS"
     },
     {
-      "id": "20261217-016",
+      "id": "20261217-018",
       "fecha": "2026-12-17",
       "lugar": "CAPRIS",
       "destino": "STOCK",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "URUCA"
     },
     {
-      "id": "20261217-017",
+      "id": "20261217-019",
       "fecha": "2026-12-17",
       "lugar": "TUBO COBRE",
       "destino": "STOCK",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
     },
     {
-      "id": "20261217-018",
+      "id": "20261217-020",
+      "fecha": "2026-12-17",
+      "lugar": "DITESA URUCA",
+      "destino": "CONSIGNACION",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-021",
       "fecha": "2026-12-17",
       "lugar": "TECNOVAL",
       "destino": "STOCK X2",
@@ -87258,7 +87294,7 @@
       "ubicacion": "ZAPOTE"
     },
     {
-      "id": "20261217-019",
+      "id": "20261217-022",
       "fecha": "2026-12-17",
       "lugar": "ARSA",
       "destino": "STOCK",
@@ -87270,61 +87306,25 @@
       "ubicacion": "GOICOECHEA"
     },
     {
-      "id": "20261217-020",
+      "id": "20261217-023",
       "fecha": "2026-12-17",
       "lugar": "BRIDGESTONE",
       "destino": "ENTREGAR",
       "responsable": "MANUEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
     },
     {
-      "id": "20261217-021",
+      "id": "20261217-024",
       "fecha": "2026-12-17",
       "lugar": "NOVEX HEREDIA",
       "destino": "UNILEVER",
       "responsable": "MANUEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
-      "urgencia": false,
-      "observaciones": "",
-      "ubicacion": ""
-    },
-    {
-      "id": "20261217-022",
-      "fecha": "2026-12-17",
-      "lugar": "UNILEVER",
-      "destino": "ENTREGAR",
-      "responsable": "MANUEL",
-      "compromiso": "",
-      "estado": "PENDIENTE",
-      "urgencia": false,
-      "observaciones": "",
-      "ubicacion": "BELEN"
-    },
-    {
-      "id": "20261217-023",
-      "fecha": "2026-12-17",
-      "lugar": "FABRICA",
-      "destino": "CHIQUITA",
-      "responsable": "MANUEL",
-      "compromiso": "",
-      "estado": "PENDIENTE",
-      "urgencia": false,
-      "observaciones": "",
-      "ubicacion": "HEREDIA"
-    },
-    {
-      "id": "20261217-024",
-      "fecha": "2026-12-17",
-      "lugar": "MENDEZ",
-      "destino": "ENVIAR CHIQUITA",
-      "responsable": "MANUEL",
-      "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -87332,14 +87332,98 @@
     {
       "id": "20261217-025",
       "fecha": "2026-12-17",
+      "lugar": "UNILEVER",
+      "destino": "ENTREGAR",
+      "responsable": "MANUEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "BELEN"
+    },
+    {
+      "id": "20261217-026",
+      "fecha": "2026-12-17",
+      "lugar": "FABRICA",
+      "destino": "CHIQUITA",
+      "responsable": "MANUEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "HEREDIA"
+    },
+    {
+      "id": "20261217-027",
+      "fecha": "2026-12-17",
+      "lugar": "MENDEZ",
+      "destino": "ENVIAR CHIQUITA",
+      "responsable": "MANUEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-028",
+      "fecha": "2026-12-17",
       "lugar": "DOCUMENTOS ADRI",
       "destino": "OFICINA",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
+    },
+    {
+      "id": "20261217-029",
+      "fecha": "2026-12-17",
+      "lugar": "TECNOVAL",
+      "destino": "FRUTILIGHT",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "ZAPOTE"
+    },
+    {
+      "id": "20261217-030",
+      "fecha": "2026-12-17",
+      "lugar": "BARQUERO",
+      "destino": "ENVIAR FRUTILIGHT",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-031",
+      "fecha": "2026-12-17",
+      "lugar": "OFICINA",
+      "destino": "ALCAMES",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261217-032",
+      "fecha": "2026-12-17",
+      "lugar": "BUEN PRECIO",
+      "destino": "ALCAMES",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "CURRIDABAT"
     }
   ]
 }
