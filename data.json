@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T15:04:33.207725+00:00",
+  "generated_at": "2026-12-21T16:37:53.008650+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-21T14:58:43.330Z"
+    "modified_time": "2026-12-21T16:36:09.434Z"
   },
   "records": [
     {
@@ -87968,11 +87968,11 @@
     {
       "id": "20261221-001",
       "fecha": "2026-12-21",
-      "lugar": "MEJIA",
+      "lugar": "TAVO",
       "destino": "BERMUDEZ X2",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": ""
@@ -87984,7 +87984,7 @@
       "destino": "SIGMA",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": false,
       "observaciones": "",
       "ubicacion": "TIBAS"
@@ -88004,90 +88004,6 @@
     {
       "id": "20261221-004",
       "fecha": "2026-12-21",
-      "lugar": "TORCASA",
-      "destino": "UNILEVER",
-      "responsable": "GABRIEL",
-      "compromiso": "",
-      "estado": "COMPLETADO",
-      "urgencia": false,
-      "observaciones": "",
-      "ubicacion": "SAN JOSE AV.10"
-    },
-    {
-      "id": "20261221-005",
-      "fecha": "2026-12-21",
-      "lugar": "UNILEVER",
-      "destino": "ENTREGAR",
-      "responsable": "GABRIEL",
-      "compromiso": "",
-      "estado": "PENDIENTE",
-      "urgencia": false,
-      "observaciones": "",
-      "ubicacion": "BELEN"
-    },
-    {
-      "id": "20261221-006",
-      "fecha": "2026-12-21",
-      "lugar": "CONSTRUPLAZA ESCAZU",
-      "destino": "JW",
-      "responsable": "WAY",
-      "compromiso": "",
-      "estado": "PENDIENTE",
-      "urgencia": false,
-      "observaciones": "",
-      "ubicacion": ""
-    },
-    {
-      "id": "20261221-007",
-      "fecha": "2026-12-21",
-      "lugar": "CURUBANDE",
-      "destino": "JW",
-      "responsable": "WAY",
-      "compromiso": "",
-      "estado": "PENDIENTE",
-      "urgencia": false,
-      "observaciones": "",
-      "ubicacion": ""
-    },
-    {
-      "id": "20261221-008",
-      "fecha": "2026-12-21",
-      "lugar": "DIESA URUCA",
-      "destino": "POCHOTE",
-      "responsable": "NOEL",
-      "compromiso": "",
-      "estado": "PENDIENTE",
-      "urgencia": false,
-      "observaciones": "",
-      "ubicacion": ""
-    },
-    {
-      "id": "20261221-009",
-      "fecha": "2026-12-21",
-      "lugar": "CURUBANDE",
-      "destino": "POCHOTE",
-      "responsable": "NOEL",
-      "compromiso": "",
-      "estado": "PENDIENTE",
-      "urgencia": false,
-      "observaciones": "",
-      "ubicacion": ""
-    },
-    {
-      "id": "20261221-010",
-      "fecha": "2026-12-21",
-      "lugar": "FRUTA INTERNACIONAL",
-      "destino": "OFICINA",
-      "responsable": "NOEL",
-      "compromiso": "",
-      "estado": "PENDIENTE",
-      "urgencia": true,
-      "observaciones": "",
-      "ubicacion": ""
-    },
-    {
-      "id": "20261221-011",
-      "fecha": "2026-12-21",
       "lugar": "PROYECTOS",
       "destino": "FIRESTONE",
       "responsable": "CHITO",
@@ -88098,19 +88014,19 @@
       "ubicacion": ""
     },
     {
-      "id": "20261221-012",
+      "id": "20261221-005",
       "fecha": "2026-12-21",
       "lugar": "CENTENO",
       "destino": "ENVIAR FIRESTONE",
       "responsable": "CHITO",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": ""
     },
     {
-      "id": "20261221-013",
+      "id": "20261221-006",
       "fecha": "2026-12-21",
       "lugar": "MAFISA",
       "destino": "SUR",
@@ -88122,7 +88038,7 @@
       "ubicacion": "CALLE BLANCOS"
     },
     {
-      "id": "20261221-014",
+      "id": "20261221-007",
       "fecha": "2026-12-21",
       "lugar": "TECAGRI",
       "destino": "SUR",
@@ -88134,7 +88050,67 @@
       "ubicacion": ""
     },
     {
-      "id": "20261221-015",
+      "id": "20261221-008",
+      "fecha": "2026-12-21",
+      "lugar": "CONSTRUPLAZA ESCAZU",
+      "destino": "JW",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261221-009",
+      "fecha": "2026-12-21",
+      "lugar": "CURUBANDE",
+      "destino": "JW",
+      "responsable": "WAY",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261221-010",
+      "fecha": "2026-12-21",
+      "lugar": "DIESA URUCA",
+      "destino": "POCHOTE",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261221-011",
+      "fecha": "2026-12-21",
+      "lugar": "CURUBANDE",
+      "destino": "POCHOTE",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261221-012",
+      "fecha": "2026-12-21",
+      "lugar": "FRUTA INTERNACIONAL",
+      "destino": "OFICINA",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": ""
+    },
+    {
+      "id": "20261221-013",
       "fecha": "2026-12-21",
       "lugar": "ARSA",
       "destino": "KERRY",
@@ -88146,31 +88122,31 @@
       "ubicacion": "GOICOECHEA"
     },
     {
-      "id": "20261221-016",
+      "id": "20261221-014",
       "fecha": "2026-12-21",
       "lugar": "BUEN PRECIO",
       "destino": "KERRY",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "CURRIDABAT"
     },
     {
-      "id": "20261221-017",
+      "id": "20261221-015",
       "fecha": "2026-12-21",
       "lugar": "CAPRIS",
       "destino": "KERRY",
       "responsable": "NOEL",
       "compromiso": "",
-      "estado": "PENDIENTE",
+      "estado": "COMPLETADO",
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "URUCA"
     },
     {
-      "id": "20261221-018",
+      "id": "20261221-016",
       "fecha": "2026-12-21",
       "lugar": "MAFISA",
       "destino": "KERRY",
@@ -88180,6 +88156,42 @@
       "urgencia": true,
       "observaciones": "",
       "ubicacion": "CALLE BLANCOS"
+    },
+    {
+      "id": "20261221-017",
+      "fecha": "2026-12-21",
+      "lugar": "REPOSA",
+      "destino": "KERRY",
+      "responsable": "NOEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "CURRIDABAT"
+    },
+    {
+      "id": "20261221-018",
+      "fecha": "2026-12-21",
+      "lugar": "TORCASA",
+      "destino": "UNILEVER",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "SAN JOSE AV.10"
+    },
+    {
+      "id": "20261221-019",
+      "fecha": "2026-12-21",
+      "lugar": "UNILEVER",
+      "destino": "ENTREGAR",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "COMPLETADO",
+      "urgencia": false,
+      "observaciones": "",
+      "ubicacion": "BELEN"
     }
   ]
 }
