@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T16:37:53.008650+00:00",
+  "generated_at": "2026-12-21T16:52:30.422207+00:00",
   "source": {
     "name": "Registro Urgencias.xlsx",
-    "modified_time": "2026-12-21T16:36:09.434Z"
+    "modified_time": "2026-12-21T16:49:06.056Z"
   },
   "records": [
     {
@@ -88160,6 +88160,30 @@
     {
       "id": "20261221-017",
       "fecha": "2026-12-21",
+      "lugar": "TECNOVAL",
+      "destino": "UNILEVER",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "ZAPOTE"
+    },
+    {
+      "id": "20261221-018",
+      "fecha": "2026-12-21",
+      "lugar": "UNILEVER",
+      "destino": "ENTREGAR",
+      "responsable": "GABRIEL",
+      "compromiso": "",
+      "estado": "PENDIENTE",
+      "urgencia": true,
+      "observaciones": "",
+      "ubicacion": "BELEN"
+    },
+    {
+      "id": "20261221-019",
+      "fecha": "2026-12-21",
       "lugar": "REPOSA",
       "destino": "KERRY",
       "responsable": "NOEL",
@@ -88170,7 +88194,7 @@
       "ubicacion": "CURRIDABAT"
     },
     {
-      "id": "20261221-018",
+      "id": "20261221-020",
       "fecha": "2026-12-21",
       "lugar": "TORCASA",
       "destino": "UNILEVER",
@@ -88182,7 +88206,7 @@
       "ubicacion": "SAN JOSE AV.10"
     },
     {
-      "id": "20261221-019",
+      "id": "20261221-021",
       "fecha": "2026-12-21",
       "lugar": "UNILEVER",
       "destino": "ENTREGAR",
